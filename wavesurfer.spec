@@ -1,6 +1,6 @@
 %define name	wavesurfer
 %define version 1.8.5
-%define release 6
+%define release 7
 
 Summary:	Script-driven sound processing toolkit
 Name:		%{name}
